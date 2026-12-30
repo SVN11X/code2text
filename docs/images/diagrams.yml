@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../code2text/docs/images
+
+diagrams:
+  capture-home:
+    format: capture
+    file: home
+    date: 2026-12-30
+    title: {es: "¿Cómo se usa?", en: "How do you use it?"}
+    alt:
+      es: "La página de Code2Text con la zona para arrastrar un ZIP o documentos y el botón para seleccionar archivos."
+      en: "The Code2Text page, in Spanish, with the area to drop a ZIP or documents and the button to select files."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Qué hace con tu ZIP?", en: "What does it do with your ZIP?"}
+    alt:
+      es: "Eliges un ZIP, el navegador lee sus archivos de a uno y escribe todo en un solo archivo de texto."
+      en: "You choose a ZIP, the browser reads its files one by one and writes everything into a single text file."
+    cards:
+      - {role: person, icon: folder, es: ["Eliges", "un ZIP"], en: ["You choose", "a ZIP"]}
+      - {role: work, icon: search, es: ["Lee", "de a un archivo"], en: ["It reads", "one file at a time"]}
+      - {role: ok, icon: document, es: ["Guarda", "un solo texto"], en: ["It saves", "a single text"]}
